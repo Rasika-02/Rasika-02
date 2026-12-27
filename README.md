@@ -59,7 +59,7 @@ Weekly Indian meal plans that learn from your likes, allergies and budget. I led
 <br><br>
 <code>FastAPI</code> <code>scikit-learn</code> <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code>
 <br><br>
-<a href="https://github.com/Rasika-02/NutriAi"><img src="assets/btn-code.svg" height="38" alt="See the NutriAI code"></a>
+<a href="https://drive.google.com/file/d/13RqyECNz40OIEXa9l43pehlJdM1aQSOb/view"><img src="assets/btn-video.svg" height="38" alt="Watch the NutriAI video"></a> <a href="https://github.com/Rasika-02/NutriAi"><img src="assets/btn-code.svg" height="38" alt="See the NutriAI code"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Rasika-02/urban-traffic-dashboard"><img src="assets/traffic.png" width="100%" alt="Traffic dashboard with key numbers and a trend chart"></a>
